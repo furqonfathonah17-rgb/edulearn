@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursus CSS Lengkap - EduLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .lesson-container {
+            max-width: 900px;
+            margin: 100px auto 50px;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+        }
+        .lesson-header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .lesson-header h1 {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+        .lesson-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--gray-color);
+        }
+        .lesson-list {
+            list-style: none;
+            padding: 0;
+        }
+        .lesson-list li {
+            margin-bottom: 15px;
+        }
+        .lesson-list a {
+            display: block;
+            padding: 15px 20px;
+            background: var(--light-gray);
+            border-radius: 10px;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .lesson-list a:hover {
+            background: var(--primary-color);
+            color: var(--white);
+            transform: translateX(10px);
+        }
+        .lesson-list a i {
+            margin-right: 10px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .code-block {
+            background: #1E293B;
+            color: #E2E8F0;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre;
+        }
+        .code-block {
+            background: #f8f9fa;
+            color: #212529;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-size: 16px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            border-left: 4px solid #007bff;
+        }
+        
+        .code-block .tag { color: #dc3545 !important; }
+        .code-block .prop { color: #007bff !important; }
+        .code-block .value { color: #28a745 !important; }
+        .code-block .comment { color: #6c757d; font-style: italic; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Edu<span>Learn</span></div>
+            <nav class="nav">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#materials">Materi</a>
+                <a href="index.html#contact">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="lesson-container">
+        <a href="index.html#materials" class="back-link"><i class="fas fa-arrow-left"></i> Kembali ke Materi</a>
+        
+        <div class="lesson-header">
+            <h1>🎨 Kursus CSS Lengkap</h1>
+            <div class="lesson-meta">
+                <span>⏱️ Total: 18 Jam</span>
+                <span>📚 7 Pelajaran</span>
+                <span>⭐ Tingkat: Menengah</span>
+            </div>
+        </div>
+
+        <h2>Daftar Pelajaran</h2>
+        <ul class="lesson-list">
+            <li>
+                <a href="#lesson1"><i class="fas fa-play-circle"></i> 1. CSS Fundamental</a>
+            </li>
+            <li>
+                <a href="#lesson2"><i class="fas fa-play-circle"></i> 2. CSS Selectors</a>
+            </li>
+            <li>
+                <a href="#lesson3"><i class="fas fa-play-circle"></i> 3. CSS Flexbox</a>
+            </li>
+            <li>
+                <a href="#lesson4"><i class="fas fa-play-circle"></i> 4. CSS Grid</a>
+            </li>
+            <li>
+                <a href="#lesson5"><i class="fas fa-play-circle"></i> 5. CSS Responsive Design</a>
+            </li>
+            <li>
+                <a href="#lesson6"><i class="fas fa-play-circle"></i> 6. CSS Animations</a>
+            </li>
+            <li>
+                <a href="#lesson7"><i class="fas fa-play-circle"></i> 7. CSS Variables</a>
+            </li>
+        </ul>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid var(--light-gray);">
+
+        <!-- Lesson 1 -->
+        <div id="lesson1" class="lesson-content">
+            <h2>1. CSS Fundamental</h2>
+            <p><strong>CSS (Cascading Style Sheets)</strong> mengontrol tampilan dan layout halaman web. Ada 3 cara menghubungkan CSS ke HTML.</p>
+
+            <h3>Cara Menyertakan CSS:</h3>
+            <ul>
+                <li><code><link rel="stylesheet" href="style.css"></code> - External (disarankan)</li>
+                <li><code><style>...</style></code> - Internal</li>
+                <li><code>style="color: red;"</code> - Inline (hindari)</li>
+            </ul>
+
+            <h3>Syntax Dasar CSS:</h3>
+            <div class="code-block">/* Selector { property: value; } */
+<span class="tag">p</span> {
+    <span class="prop">color</span>: <span class="value">blue</span>;
+    <span class="prop">font-size</span>: <span class="value">16px</span>;
+    <span class="prop">margin</span>: <span class="value">10px 0</span>;
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Selalu gunakan external CSS untuk maintainability dan caching browser.</p>
+            </div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Buat file style.css dan link ke HTML:</p>
+                <div class="code-block"><!-- HTML -->
+<span class="tag"><link rel="stylesheet" href="style.css"></span>
+
+<!-- style.css -->
+<span class="tag">body</span> { <span class="prop">font-family</span>: Arial; }
+<span class="tag">h1</span> { <span class="prop">color</span>: <span class="value">navy</span>; }</div>
+            </div>
+        </div>
+
+        <!-- Lesson 2 -->
+        <div id="lesson2" class="lesson-content">
+            <h2>2. CSS Selectors</h2>
+            <p><strong>CSS Selectors</strong> menarget elemen HTML spesifik untuk styling.</p>
+
+            <h3>Jenis Selector Utama:</h3>
+            <div class="code-block">/* Element Selector */
+<span class="tag">p</span> { <span class="prop">color</span>: <span class="value">blue</span>; }
+
+ /* Class Selector */
+<span class="tag">.highlight</span> { <span class="prop">background</span>: yellow; }
+
+ /* ID Selector */
+<span class="tag">#header</span> { <span class="prop">background</span>: navy; }
+
+ /* Universal Selector */
+<span class="tag">*</span> { <span class="prop">margin</span>: 0; }
+
+ /* Attribute Selector */
+<span class="tag">input[required]</span> { <span class="prop">border</span>: 2px solid red; }</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> ID lebih spesifik daripada class (1:1000). Hindari universal selector (*) untuk performa.</p>
+            </div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Style semua link dengan class:</p>
+                <div class="code-block">/* HTML */
+<span class="tag"><a class="btn" href="#"></span>Click<span class="tag"></a></span>
+
+ /* CSS */
+<span class="tag">.btn</span> {
+    <span class="prop">padding</span>: 10px 20px;
+    <span class="prop">background</span>: <span class="value">#007bff</span>;
+    <span class="prop">color</span>: white;
+}</div>
+            </div>
+        </div>
+
+        <!-- Lesson 3 -->
+        <div id="lesson3" class="lesson-content">
+            <h2>3. CSS Flexbox</h2>
+            <p><strong>Flexbox</strong> satu dimensi layout system untuk align/justify items.</p>
+
+            <h3>Flexbox Dasar:</h3>
+            <div class="code-block"><span class="tag">.container</span> {
+    <span class="prop">display</span>: <span class="value">flex</span>;           <span class="text">/* Aktifkan flex */</span>
+    <span class="prop">flex-direction</span>: <span class="value">row</span>;     <span class="text">/* row | column */</span>
+    <span class="prop">justify-content</span>: <span class="value">center</span>; <span class="text">/* align horizontal */</span>
+    <span class="prop">align-items</span>: <span class="value">center</span>;     <span class="text">/* align vertical */</span>
+    <span class="prop">gap</span>: <span class="value">20px</span>;                <span class="text">/* spacing antar item */</span>
+}</div>
+
+            <h3>Flex Properties Anak:</h3>
+            <div class="code-block"><span class="tag">.item</span> {
+    <span class="prop">flex-grow</span>: 1;    <span class="text">/* Tumbuh mengisi space */</span>
+    <span class="prop">flex-shrink</span>: 0; <span class="text">/* Tidak mengecil */</span>
+    <span class="prop">flex-basis</span>: 200px; <span class="text">/* Ukuran awal */</span>
+    /* Shorthand: flex: 1 0 200px; */
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Gunakan <code>gap</code> untuk spacing (lebih modern daripada margin).</p>
+            </div>
+        </div>
+
+        <!-- Lesson 4 -->
+        <div id="lesson4" class="lesson-content">
+            <h2>4. CSS Grid</h2>
+            <p><strong>CSS Grid</strong> dua dimensi layout untuk complex layouts.</p>
+
+            <h3>Grid Container:</h3>
+            <div class="code-block"><span class="tag">.grid</span> {
+    <span class="prop">display</span>: <span class="value">grid</span>;
+    <span class="prop">grid-template-columns</span>: 1fr 2fr 1fr;  <span class="text">/* 3 kolom */</span>
+    <span class="prop">grid-template-rows</span>: 100px auto;     <span class="text">/* 2 baris */</span>
+    <span class="prop">gap</span>: 20px;
+    <span class="prop">grid-template-areas</span>: 
+        <span class="value">"header header"</span>
+        <span class="value">"sidebar main"</span>
+        <span class="value">"footer footer"</span>;
+}</div>
+
+            <h3>Grid Items:</h3>
+            <div class="code-block"><span class="tag">.header</span> { <span class="prop">grid-area</span>: <span class="value">header</span>; }
+<span class="tag">.main</span> { <span class="prop">grid-area</span>: <span class="value">main</span>; }
+<span class="tag">.sidebar</span> { <span class="prop">grid-area</span>: <span class="value">sidebar</span>; }</div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Buat grid 3 kolom:</p>
+                <div class="code-block"><span class="tag">.gallery</span> {
+    <span class="prop">display</span>: <span class="value">grid</span>;
+    <span class="prop">grid-template-columns</span>: <span class="value">repeat(3, 1fr)</span>;
+    <span class="prop">gap</span>: 10px;
+}</div>
+            </div>
+        </div>
+
+        <!-- Lesson 5 -->
+        <div id="lesson5" class="lesson-content">
+            <h2>5. CSS Responsive Design</h2>
+            <p><strong>Responsive design</strong> menyesuaikan tampilan berbagai ukuran layar.</p>
+
+            <h3>Media Queries:</h3>
+            <div class="code-block">@media (max-width: 768px) {      <span class="text">/* Tablet */</span>
+    <span class="tag">.container</span> {
+        <span class="prop">flex-direction</span>: <span class="value">column</span>;
+        <span class="prop">padding</span>: 20px;
+    }
+}
+
+@media (max-width: 480px) {       <span class="text">/* Mobile */</span>
+    <span class="tag">h1</span> { <span class="prop">font-size</span>: <span class="value">1.5rem</span>; }
+}</div>
+
+            <h3>Mobile-First Approach:</h3>
+            <div class="code-block">/* Base (mobile first) */
+<span class="tag">.card</span> { <span class="prop">width</span>: 100%; }
+
+ /* Tablet+ */
+@media (min-width: 768px) {
+    <span class="tag">.card</span> { <span class="prop">width</span>: 50%; }
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Gunakan <code>min-width</code> untuk mobile-first, <code>max-width</code> untuk desktop-first.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 6 -->
+        <div id="lesson6" class="lesson-content">
+            <h2>6. CSS Animations & Transitions</h2>
+            <p><strong>Animations</strong> membuat efek visual smooth dan engaging.</p>
+
+            <h3>Transitions (Sederhana):</h3>
+            <div class="code-block"><span class="tag">.btn</span> {
+    <span class="prop">transition</span>: all 0.3s ease;  <span class="text">/* property duration timing */</span>
+}
+
+<span class="tag">.btn:hover</span> {
+    <span class="prop">transform</span>: <span class="value">scale(1.05)</span>;
+    <span class="prop">background</span>: <span class="value">darkblue</span>;
+}</div>
+
+            <h3>Keyframes Animation:</h3>
+            <div class="code-block">@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { <span class="prop">transform</span>: <span class="value">translateY(0)</span>; }
+    40% { <span class="prop">transform</span>: <span class="value">translateY(-30px)</span>; }
+    60% { <span class="prop">transform</span>: <span class="value">translateY(-15px)</span>; }
+}
+
+<span class="tag">.ball</span> {
+    <span class="prop">animation</span>: <span class="value">bounce 2s infinite</span>;
+}</div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Hover effect untuk card:</p>
+                <div class="code-block"><span class="tag">.card</span> {
+    <span class="prop">transition</span>: <span class="value">transform 0.3s, box-shadow 0.3s</span>;
+}
+<span class="tag">.card:hover</span> {
+    <span class="prop">transform</span>: <span class="value">translateY(-10px)</span>;
+    <span class="prop">box-shadow</span>: 0 20px 40px rgba(0,0,0,0.1);
+}</div>
+            </div>
+        </div>
+
+        <!-- Lesson 7 -->
+        <div id="lesson7" class="lesson-content">
+            <h2>7. CSS Custom Properties (Variables)</h2>
+            <p><strong>CSS Variables</strong> membuat tema mudah diubah dan kode reusable.</p>
+
+            <h3>Definisi & Penggunaan:</h3>
+            <div class="code-block">:root {                    <span class="text">/* Global */</span>
+    <span class="prop">--primary-color</span>: <span class="value">#4F46E5</span>;
+    <span class="prop">--spacing-sm</span>: <span class="value">10px</span>;
+    <span class="prop">--spacing-lg</span>: <span class="value">40px</span>;
+}
+
+<span class="tag">body</span> {
+    <span class="prop">color</span>: <span class="value">var(--text-color, #333)</span>;  <span class="text">/* fallback */</span>
+    <span class="prop">padding</span>: <span class="value">var(--spacing-lg)</span>;
+}
+
+<span class="tag">.btn</span> {
+    <span class="prop">background</span>: <span class="value">var(--primary-color)</span>;
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Variables cascade! Ubah di :root = global effect. Gunakan fallback untuk kompatibilitas lama.</p>
+            </div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Theme switcher:</p>
+                <div class="code-block">:root {
+    <span class="prop">--bg-color</span>: white;
+    <span class="prop">--text-color</span>: black;
+}
+[data-theme="dark"] {
+    <span class="prop">--bg-color</span>: black;
+    <span class="prop">--text-color</span>: white;
+}</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: var(--primary-color); border-radius: 10px; text-align: center;">
+            <h3 style="color: white; margin-bottom: 10px;">🎉 Selamat!</h3>
+            <p style="color: white;">Kamu telah menyelesaikan Kursus CSS Lengkap!</p>
+            <a href="materi-js.html" class="btn-material" style="display: inline-block; margin-top: 15px; text-decoration: none;">Lanjut ke JavaScript →</a>
+        </div>
+    </div>
+</body>
+</html>

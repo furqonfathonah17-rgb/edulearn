@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursus JavaScript Lengkap - EduLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .lesson-container {
+            max-width: 900px;
+            margin: 100px auto 50px;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+        }
+        .lesson-header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .lesson-header h1 {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+        .lesson-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--gray-color);
+        }
+        .lesson-list {
+            list-style: none;
+            padding: 0;
+        }
+        .lesson-list li {
+            margin-bottom: 15px;
+        }
+        .lesson-list a {
+            display: block;
+            padding: 15px 20px;
+            background: var(--light-gray);
+            border-radius: 10px;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .lesson-list a:hover {
+            background: var(--primary-color);
+            color: var(--white);
+            transform: translateX(10px);
+        }
+        .lesson-list a i {
+            margin-right: 10px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .code-block {
+            background: #1E293B;
+            color: #E2E8F0;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre;
+        }
+        .code-block .keyword { color: #C084FC; }
+        .code-block .func { color: #38BDF8; }
+        .code-block .string { color: #86EFAC; }
+        .code-block .comment { color: #6B7280; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Edu<span>Learn</span></div>
+            <nav class="nav">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#materials">Materi</a>
+                <a href="index.html#contact">Kontak</a>
+            </nav>
+            <button class="btn-primary">Masuk</button>
+        </div>
+    </header>
+
+    <div class="lesson-container">
+        <a href="index.html#materials" class="back-link"><i class="fas fa-arrow-left"></i> Kembali ke Materi</a>
+        
+        <div class="lesson-header">
+            <h1>⚡ Kursus JavaScript Lengkap</h1>
+            <div class="lesson-meta">
+                <span>⏱️ Total: 20 Jam</span>
+                <span>📚 6 Pelajaran</span>
+                <span>⭐ Tingkat: Menengah-Lanjutan</span>
+            </div>
+        </div>
+
+        <h2>Daftar Pelajaran</h2>
+        <ul class="lesson-list">
+            <li>
+                <a href="#lesson1"><i class="fas fa-play-circle"></i> 1. JavaScript Dasar</a>
+            </li>
+            <li>
+                <a href="#lesson2"><i class="fas fa-play-circle"></i> 2. JavaScript Functions</a>
+            </li>
+            <li>
+                <a href="#lesson3"><i class="fas fa-play-circle"></i> 3. JavaScript DOM</a>
+            </li>
+            <li>
+                <a href="#lesson4"><i class="fas fa-play-circle"></i> 4. JavaScript Events</a>
+            </li>
+            <li>
+                <a href="#lesson5"><i class="fas fa-play-circle"></i> 5. JavaScript Array & Object</a>
+            </li>
+            <li>
+                <a href="#lesson6"><i class="fas fa-play-circle"></i> 6. JavaScript Async</a>
+            </li>
+        </ul>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid var(--light-gray);">
+
+        <!-- Lesson 1 -->
+        <div id="lesson1" class="lesson-content">
+            <h2>1. JavaScript Dasar</h2>
+            <p><strong>JavaScript (JS)</strong> membuat web interaktif. Dijalankan di browser (client-side).</p>
+
+            <h3>Variabel & Tipe Data:</h3>
+            <div class="code-block"><span class="keyword">let</span> nama = <span class="string">"Andi"</span>;       <span class="text">// String</span>
+<span class="keyword">const</span> umur = 25;                 <span class="text">// Number</span>
+<span class="keyword">let</span> isActive = <span class="keyword">true</span>;           <span class="text">// Boolean</span>
+<span class="keyword">let</span> scores = [90, 85, 95];       <span class="text">// Array</span>
+
+console.log(<span class="string">`Halo ${nama}, umur ${umur}`</span>);  <span class="text">// Template literal</span></div>
+
+            <h3>Operator:</h3>
+            <div class="code-block"><span class="keyword">let</span> a = 10, b = 5;
+a + b;  <span class="text">// 15</span>
+a === b;  <span class="text">// false (strict equal)</span>
+a >= b;  <span class="text">// true</span></div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Gunakan <code>const</code> default, <code>let</code> jika perlu reassign. Hindari <code>var</code> (hoisting issues).</p>
+            </div>
+        </div>
+
+        <!-- Lesson 2 -->
+        <div id="lesson2" class="lesson-content">
+            <h2>2. Functions</h2>
+            <p><strong>Functions</strong> blok kode reusable dengan input/output.</p>
+
+            <h3>Function Types:</h3>
+            <div class="code-block">/* Function Declaration */
+<span class="keyword">function</span> <span class="func">tambah</span>(a, b) {
+    <span class="keyword">return</span> a + b;
+}
+
+/* Arrow Function (ES6) */
+<span class="keyword">const</span> <span class="func">kali</span> = (a, b) => a * b;
+
+/* Default Parameters */
+<span class="keyword">function</span> <span class="func">sapa</span>(nama = <span class="string">"Teman"</span>) {
+    console.log(<span class="string">`Halo ${nama}!`</span>);
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Arrow functions lebih pendek, tapi <code>this</code> binding berbeda.</p>
+            </div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Calculator function:</p>
+                <div class="code-block"><span class="keyword">function</span> <span class="func">hitung</span>(operasi, a, b) {
+    <span class="keyword">switch</span>(operasi) {
+        <span class="keyword">case</span> <span class="string">'+'</span>: <span class="keyword">return</span> a + b;
+        <span class="keyword">case</span> <span class="string">'-'</span>: <span class="keyword">return</span> a - b;
+        <span class="keyword">default</span>: <span class="keyword">return</span> <span class="string">'Error'</span>;
+    }
+}
+console.log(hitung(<span class="string">'+'</span>, 5, 3));</div>
+            </div>
+        </div>
+
+        <!-- Lesson 3 -->
+        <div id="lesson3" class="lesson-content">
+            <h2>3. DOM Manipulation</h2>
+            <p><strong>DOM (Document Object Model)</strong> tree HTML yang bisa dimanipulasi JS.</p>
+
+            <h3>Selector & Getter:</h3>
+            <div class="code-block">// Get element
+<span class="keyword">const</span> title = document.querySelector(<span class="string">'h1'</span>);
+<span class="keyword">const</span> btns = document.querySelectorAll(<span class="string">'.btn'</span>);
+
+ // Ubah content
+title.textContent = <span class="string">'New Title'</span>;
+title.innerHTML = <span class="string">'<strong>Bold</strong>'</span>;
+
+ // Style
+title.style.color = <span class="string">'blue'</span>;
+title.classList.add(<span class="string">'active'</span>);</div>
+
+            <h3>Create/Delete:</h3>
+            <div class="code-block"><span class="keyword">const</span> newDiv = document.createElement(<span class="string">'div'</span>);
+newDiv.textContent = <span class="string">'Hello DOM!'</span>;
+document.body.appendChild(newDiv);
+
+ // Hapus
+newDiv.remove();</div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Counter sederhana:</p>
+                <div class="code-block"><span class="keyword">let</span> count = 0;
+<span class="keyword">const</span> counter = document.getElementById(<span class="string">'counter'</span>);
+<span class="keyword">const</span> btn = document.getElementById(<span class="string">'btn'</span>);
+
+btn.addEventListener(<span class="string">'click'</span>, () => {
+    count++;
+    counter.textContent = count;
+});</div>
+            </div>
+        </div>
+
+        <!-- Lesson 4 -->
+        <div id="lesson4" class="lesson-content">
+            <h2>4. Events</h2>
+            <p><strong>Events</strong> tangkap interaksi user (click, input, scroll).</p>
+
+            <h3>Event Listener:</h3>
+            <div class="code-block">// Click
+btn.addEventListener(<span class="string">'click'</span>, <span class="keyword">function</span>() {
+    console.log(<span class="string">'Clicked!'</span>);
+});
+
+// Arrow function
+btn.addEventListener(<span class="string">'click'</span>, () => alert(<span class="string">'Hello'</span>));
+
+// Event object
+btn.addEventListener(<span class="string">'click'</span>, (e) => {
+    e.preventDefault();  <span class="text">// Stop default</span>
+    console.log(e.target);
+});</div>
+
+            <h3>Common Events:</h3>
+            <div class="code-block"><span class="comment">// Form
+form.addEventListener('submit', (e) => e.preventDefault());
+
+ // Input
+input.addEventListener('input', () => console.log(input.value));
+
+ // Keyboard
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') doSomething();
+});</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> Gunakan <code>addEventListener</code> (tidak overwrite). Event bubbling: child → parent.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 5 -->
+        <div id="lesson5" class="lesson-content">
+            <h2>5. Arrays & Objects</h2>
+            <p><strong>Arrays</strong> list ordered, <strong>Objects</strong> key-value pairs.</p>
+
+            <h3>Arrays Methods:</h3>
+            <div class="code-block"><span class="keyword">const</span> fruits = [<span class="string">'apple'</span>, <span class="string">'banana'</span>, <span class="string">'cherry'</span>];
+
+ // Tambah/Hapus
+fruits.push(<span class="string">'date'</span>);           <span class="text">// [a,b,c,d]</span>
+fruits.pop();                     <span class="text">// Hapus last</span>
+fruits.unshift(<span class="string">'lemon'</span>);       <span class="text">// Tambah first</span>
+
+ // Transform
+<span class="keyword">const</span> upper = fruits.map(f => f.toUpperCase());
+<span class="keyword">const</span> long = fruits.filter(f => f.length > 5);
+<span class="keyword">const</span> found = fruits.find(f => f.startsWith(<span class="string">'b'</span>));</div>
+
+            <h3>Objects:</h3>
+            <div class="code-block"><span class="keyword">const</span> user = {
+    name: <span class="string">'Andi'</span>,
+    age: 25,
+    skills: [<span class="string">'JS'</span>, <span class="string">'HTML'</span>]
+};
+
+console.log(user.name);           <span class="text">// Dot notation</span>
+console.log(user[<span class="string">'age'</span>]);        <span class="text">// Bracket</span>
+
+<span class="keyword">const</span> {name, age} = user;      <span class="text">// Destructuring</span></div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Todo list:</p>
+                <div class="code-block"><span class="keyword">const</span> todos = [];
+
+<span class="keyword">function</span> addTodo(text) {
+    todos.push({id: Date.now(), text, done: <span class="keyword">false</span>});
+}
+addTodo(<span class="string">'Belajar JS'</span>);
+console.log(todos);</div>
+            </div>
+        </div>
+
+        <!-- Lesson 6 -->
+        <div id="lesson6" class="lesson-content">
+            <h2>6. Async JavaScript</h2>
+            <p><strong>Async</strong> handle operasi lambat (API, file) tanpa block UI.</p>
+
+            <h3>Callbacks → Promise → Async/Await:</h3>
+            <div class="code-block">/* Callback Hell (hindari) */
+getUser(1, (user) => {
+    getPosts(user.id, (posts) => {
+        display(posts);
+    });
+});
+
+/* Promise */
+getUser(1)
+    .then(user => getPosts(user.id))
+    .then(posts => display(posts))
+    .catch(err => console.error(err));
+
+/* Async/Await (cleanest) */
+<span class="keyword">async</span> <span class="keyword">function</span> showUser() {
+    <span class="keyword">try</span> {
+        <span class="keyword">const</span> user = <span class="keyword">await</span> getUser(1);
+        <span class="keyword">const</span> posts = <span class="keyword">await</span> getPosts(user.id);
+        display(posts);
+    } <span class="keyword">catch</span> (err) {
+        console.error(err);
+    }
+}</div>
+
+            <div class="info-box">
+                <p>💡 <strong>Tips:</strong> <code>async/await</code> lebih readable. Selalu wrap dalam try/catch.</p>
+            </div>
+
+            <div class="try-it-box">
+                <h4>🖥️ Coba Sendiri!</h4>
+                <p>Fetch API:</p>
+                <div class="code-block"><span class="keyword">async</span> <span class="keyword">function</span> getUsers() {
+    <span class="keyword">const</span> res = <span class="keyword">await</span> fetch(<span class="string">'https://jsonplaceholder.typicode.com/users'</span>);
+    <span class="keyword">const</span> users = <span class="keyword">await</span> res.json();
+    console.log(users);
+}
+getUsers();</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: var(--primary-color); border-radius: 10px; text-align: center;">
+            <h3 style="color: white; margin-bottom: 10px;">🎉 Selamat!</h3>
+            <p style="color: white;">Kamu telah menyelesaikan Kursus JavaScript Lengkap!</p>
+            <a href="index.html#materials" class="btn-material" style="display: inline-block; margin-top: 15px; text-decoration: none;">Kembali ke Materi →</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursus HTML Lengkap - EduLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .lesson-container {
+            max-width: 900px;
+            margin: 100px auto 50px;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+        }
+        .lesson-header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .lesson-header h1 {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+        .lesson-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--gray-color);
+            flex-wrap: wrap;
+        }
+        .lesson-list {
+            list-style: none;
+            padding: 0;
+        }
+        .lesson-list li {
+            margin-bottom: 15px;
+        }
+        .lesson-list a {
+            display: block;
+            padding: 15px 20px;
+            background: var(--light-gray);
+            border-radius: 10px;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .lesson-list a:hover {
+            background: var(--primary-color);
+            color: var(--white);
+            transform: translateX(10px);
+        }
+        .lesson-list a i {
+            margin-right: 10px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .code-block {
+            background: #1E293B;
+            color: #E2E8F0;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre;
+        }
+        .code-block .tag { color: #F472B6; }
+        .code-block .prop { color: #38BDF8; }
+        .code-block .value { color: #86EFAC; }
+        .code-block .text { color: #E2E8F0; }
+        .lesson-content {
+            margin-top: 30px;
+        }
+        .lesson-content h2 {
+            color: var(--primary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .lesson-content h3 {
+            color: var(--dark-color);
+            margin: 20px 0 10px;
+        }
+        .lesson-content p {
+            color: var(--light-dark);
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .lesson-content ul, .lesson-content ol {
+            margin: 15px 0 15px 25px;
+            color: var(--light-dark);
+        }
+        .lesson-content li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        .info-box {
+            background: #EFF6FF;
+            border-left: 4px solid #3B82F6;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .info-box p {
+            color: #1E40AF;
+            margin: 0;
+        }
+        .try-it-box {
+            background: #F0FDF4;
+            border: 2px solid #22C55E;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .try-it-box h4 {
+            color: #166534;
+            margin-bottom: 10px;
+        }
+        .try-it-box p {
+            color: #15803D;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Edu<span>Learn</span></div>
+            <nav class="nav">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#materials">Materi</a>
+                <a href="index.html#contact">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="lesson-container">
+        <a href="index.html#materials" class="back-link"><i class="fas fa-arrow-left"></i> Kembali ke Materi</a>
+        
+        <div class="lesson-header">
+            <h1>📚 Kursus HTML Lengkap (10 Materi)</h1>
+            <div class="lesson-meta">
+                <span>⏱️ Total: 10 Jam</span>
+                <span>📚 10 Pelajaran</span>
+                <span>⭐ Tingkat: Pemula</span>
+            </div>
+        </div>
+
+        <h2>Daftar Pelajaran (10 Materi)</h2>
+        <ul class="lesson-list">
+            <li><a href="#lesson1"><i class="fas fa-play-circle"></i> 1. Pengenalan HTML</a></li>
+            <li><a href="#lesson2"><i class="fas fa-play-circle"></i> 2. Struktur Dasar HTML</a></li>
+            <li><a href="#lesson3"><i class="fas fa-play-circle"></i> 3. Heading & Paragraph</a></li>
+            <li><a href="#lesson4"><i class="fas fa-play-circle"></i> 4. Text Formatting</a></li>
+            <li><a href="#lesson5"><i class="fas fa-play-circle"></i> 5. Links & Navigation</a></li>
+            <li><a href="#lesson6"><i class="fas fa-play-circle"></i> 6. Images & Media</a></li>
+            <li><a href="#lesson7"><i class="fas fa-play-circle"></i> 7. Lists (UL, OL, DL)</a></li>
+            <li><a href="#lesson8"><i class="fas fa-play-circle"></i> 8. Tables</a></li>
+            <li><a href="#lesson9"><i class="fas fa-play-circle"></i> 9. Forms - Input Elements</a></li>
+            <li><a href="#lesson10"><i class="fas fa-play-circle"></i> 10. Forms - Validation</a></li>
+        </ul>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid var(--light-gray);">
+
+        <!-- Lesson 1: Pengenalan HTML -->
+        <div id="lesson1" class="lesson-content">
+            <h2>1. Pengenalan HTML</h2>
+            <p><strong>HTML (HyperText Markup Language)</strong> adalah bahasa markup standar untuk membuat halaman web.</p>
+            <div class="code-block"><span class="tag"><!DOCTYPE html></span>
+<span class="tag"><html></span>
+<span class="tag"><head></span>
+    <span class="tag"><title></span><span class="text">Judul</span><span class="tag"></title></span>
+<span class="tag"></head></span>
+<span class="tag"><body></span>
+    <span class="tag"><h1></span><span class="text">Halo Dunia!</span><span class="tag"></h1></span>
+<span class="tag"></body></span>
+<span class="tag"></html></span></div>
+            <div class="info-box">
+                <p>💡 HTML = struktur, CSS = style, JS = interaksi</p>
+            </div>
+        </div>
+
+        <!-- Lesson 2: Struktur Dasar -->
+        <div id="lesson2" class="lesson-content">
+            <h2>2. Struktur Dasar HTML</h2>
+            <div class="code-block"><span class="tag"><!DOCTYPE html></span>
+<span class="tag"><html lang="id"></span>
+<span class="tag"><head></span>
+    <span class="tag"><meta charset="UTF-8"></span>
+    <span class="tag"><meta name="viewport" content="width=device-width, initial-scale=1.0"></span>
+    <span class="tag"><title></span>Judul<span class="tag"></title></span>
+<span class="tag"></head></span>
+<span class="tag"><body></span> Konten <span class="tag"></body></span>
+<span class="tag"></html></span></div>
+        </div>
+
+        <!-- Lesson 3: Heading & Paragraph -->
+        <div id="lesson3" class="lesson-content">
+            <h2>3. Heading & Paragraph</h2>
+            <div class="code-block"><span class="tag"><h1></span>H1<span class="tag"></h1></span> <span class="tag"><h2></span>H2<span class="tag"></h2></span>
+<span class="tag"><p></span>Ini paragraf.<span class="tag"></p></span>
+<span class="tag"><br></span> Line break</div>
+        </div>
+
+        <!-- Lesson 4: Text Formatting -->
+        <div id="lesson4" class="lesson-content">
+            <h2>4. Text Formatting</h2>
+            <div class="code-block"><span class="tag"><strong></span>Important<span class="tag"></strong></span> <span class="tag"><em></span>Emphasis<span class="tag"></em></span>
+<span class="tag"><u></span>Underline<span class="tag"></u></span> <span class="tag"><mark></span>Highlight<span class="tag"></mark></span></div>
+        </div>
+
+        <!-- Lesson 5: Links -->
+        <div id="lesson5" class="lesson-content">
+            <h2>5. Links & Navigation</h2>
+            <div class="code-block"><span class="tag"><a href="https://google.com" target="_blank"></span>Google<span class="tag"></a></span>
+<span class="tag"><a href="#lesson1"></span>Ke Lesson 1<span class="tag"></a></span></div>
+        </div>
+
+        <!-- Lesson 6: Images -->
+        <div id="lesson6" class="lesson-content">
+            <h2>6. Images & Media</h2>
+            <div class="code-block"><span class="tag"><img src="image.jpg" alt="Deskripsi" width="300"></span></div>
+            <div class="try-it-box">
+                <h4>🖥️ Coba!</h4>
+                <p>Gunakan alt text untuk aksesibilitas</p>
+            </div>
+        </div>
+
+        <!-- Lesson 7: Lists -->
+        <div id="lesson7" class="lesson-content">
+            <h2>7. Lists</h2>
+            <div class="code-block"><span class="tag"><ul></span>
+    <span class="tag"><li></span>Item 1<span class="tag"></li></span>
+<span class="tag"></ul></span>
+<span class="tag"><ol></span>
+    <span class="tag"><li></span>Step 1<span class="tag"></li></span>
+<span class="tag"></ol></span></div>
+        </div>
+
+        <!-- Lesson 8: Tables -->
+        <div id="lesson8" class="lesson-content">
+            <h2>8. Tables</h2>
+            <div class="code-block"><span class="tag"><table border="1"></span>
+    <span class="tag"><tr><th></span>Nama<span class="tag"></th></span><th></span>Umur<span class="tag"></th></span></span>
+    <span class="tag"><tr><td></span>Andi<span class="tag"></td></span><td></span>25<span class="tag"></td></span></span>
+<span class="tag"></table></span></div>
+        </div>
+
+        <!-- Lesson 9: Forms Input -->
+        <div id="lesson9" class="lesson-content">
+            <h2>9. Forms - Input Elements</h2>
+            <div class="code-block"><span class="tag"><form></span>
+    <span class="tag"><input type="text" placeholder="Nama"></span>
+    <span class="tag"><input type="email"></span>
+    <span class="tag"><button type="submit"></span>Kirim<span class="tag"></button></span>
+<span class="tag"></form></span></div>
+        </div>
+
+        <!-- Lesson 10: Forms Validation -->
+        <div id="lesson10" class="lesson-content">
+            <h2>10. Forms - Validation</h2>
+            <div class="code-block"><span class="tag"><input type="email" required></span>
+<span class="tag"><input type="number" min="0" max="100"></span></div>
+            <div class="info-box">
+                <p>🎉 Selesai! 10 materi HTML lengkap.</p>
+            </div>
+            <a href="materi-css.html" style="background: var(--primary-color); color: white; padding: 15px 30px; border-radius: 10px; font-weight: 600; text-decoration: none; display: inline-block;">→ Lanjut CSS ←</a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 EduLearn. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
